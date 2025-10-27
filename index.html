@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hon. Katende Kezekia Wasswa - Leadership with Dignity</title>
+    <link rel="icon" href="mp.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Base Styles */
+        :root {
+            --nup-red: #E31B23;
+            --nup-yellow: #F9A825;
+            --dark-gray: #333333;
+            --light-gray: #f5f5f5;
+            --gold: #D4AF37;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Typography */
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            color: var(--dark-gray);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            border-bottom: 2px solid var(--nup-red);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: var(--nup-red);
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(to right, var(--nup-red), var(--dark-gray));
+            color: var(--white);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            margin-left: 10px;
+        }
+        
+        .logo h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0;
+            color: var(--white);
+        }
+        
+        .logo p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+            opacity: 0.9;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav li {
+            margin-left: 1.5rem;
+        }
+        
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--nup-yellow);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section with Carousel */
+        .hero {
+            position: relative;
+            height: 80vh;
+            min-height: 500px;
+            overflow: hidden;
+        }
+        
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+        }
+        
+        .hero-slide.active {
+            opacity: 1;
+        }
+        
+        .hero-slide-1 {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('background1.jpg');
+        }
+        
+        .hero-slide-2 {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('background3.jpg');
+        }
+        
+        .hero-slide-3 {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('background2.jpg');
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 10px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .motto {
+            font-style: italic;
+            font-size: 1.5rem;
+            color: var(--nup-yellow);
+            margin: 1.5rem 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--nup-red);
+            color: var(--white);
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            margin: 0.5rem;
+        }
+        
+        .btn:hover {
+            background-color: var(--dark-gray);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--white);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--white);
+            color: var(--dark-gray);
+        }
+        
+        .hero-indicators {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .indicator.active {
+            background-color: var(--white);
+        }
+        
+        /* Highlights Section */
+        .highlights {
+            padding: 4rem 0;
+            background-color: var(--light-gray);
+        }
+        
+        .highlight-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .card {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--nup-red);
+            margin-bottom: 1rem;
+        }
+        
+        .card h3 {
+            margin-bottom: 1rem;
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 4rem 0;
+        }
+        
+        .section-alt {
+            background-color: var(--light-gray);
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .content-text {
+            padding-right: 1rem;
+        }
+        
+        .content-image {
+            text-align: center;
+        }
+        
+        .content-image img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .placeholder-img {
+            width: 100%;
+            height: 250px;
+            background-color: #ddd;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-style: italic;
+        }
+        
+        /* Timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--nup-red);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: var(--white);
+            border: 4px solid var(--nup-red);
+            border-radius: 50%;
+            top: 15px;
+            right: -10px;
+            z-index: 1;
+        }
+        
+        .left {
+            left: 0;
+        }
+        
+        .right {
+            left: 50%;
+        }
+        
+        .right::after {
+            left: -10px;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background-color: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Values List */
+        .values-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .value-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .value-icon {
+            font-size: 2rem;
+            color: var(--nup-red);
+            margin-bottom: 1rem;
+        }
+        
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            height: 200px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-style: italic;
+        }
+        
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 3rem 0 1.5rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            color: var(--nup-yellow);
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section a:hover {
+            color: var(--nup-yellow);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--nup-red);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Unity Section */
+        .unity-section {
+            background: linear-gradient(135deg, var(--nup-red), var(--dark-gray));
+            color: var(--white);
+            text-align: center;
+            padding: 5rem 0;
+        }
+        
+        .unity-section h2 {
+            color: var(--white);
+            border-bottom-color: var(--nup-yellow);
+        }
+        
+        .unity-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .unity-quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin: 2rem 0;
+            color: var(--nup-yellow);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .logo {
+                margin-bottom: 1rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 1rem;
+                right: 1rem;
+            }
+            
+            .mobile-menu {
+                display: none;
+            }
+            
+            .mobile-menu.active {
+                display: block;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item::after {
+                left: 21px;
+            }
+            
+            .left, .right {
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                  <!--<div class="logo-icon">KKW</div> -->
+                    <div class="logo-text">
+                        <h1>Hon. Katende Kezekia Wasswa</h1>
+                        <p>Leadership with Dignity. Service with Purpose.</p>
+                    </div>
+                </div>
+                <button class="mobile-menu-btn">☰</button>
+                <nav class="mobile-menu">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#journey">Political Journey</a></li>
+                        <li><a href="#unity">Party Unity</a></li>
+                        <li><a href="#mentorship">Mentorship</a></li>
+                        <li><a href="#prime-pub">Prime Pub</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero">
+        <div class="hero-slide hero-slide-1 active">
+            <div class="hero-content">
+                <h1>Hon. Katende Kezekia Wasswa</h1>
+                <p class="motto">"Mbwa teyerabira wabwe"</p>
+                <p>A leader who places party unity and community welfare above personal ambition</p>
+                <div>
+                    <a href="#about" class="btn">Learn His Story</a>
+                    <a href="#unity" class="btn btn-outline">Party Unity</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-slide hero-slide-2">
+            <div class="hero-content">
+                <h1>Principle Over Position</h1>
+                <p class="motto">"Leadership is service, not status"</p>
+                <p>Hon. Katende chose to support the party's candidate for Mityana South, demonstrating true commitment to the movement</p>
+                <div>
+                    <a href="#journey" class="btn">Political Journey</a>
+                    <a href="#unity" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-slide hero-slide-3">
+            <div class="hero-content">
+                <h1>Defender of Mityana South</h1>
+                <p class="motto">"Our community, our leaders"</p>
+                <p>He stood against external interference to protect Mityana South's right to choose its own representatives</p>
+                <div>
+                    <a href="#about" class="btn">His Legacy</a>
+                    <a href="#contact" class="btn btn-outline">Get Involved</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-indicators">
+            <div class="indicator active" data-slide="0"></div>
+            <div class="indicator" data-slide="1"></div>
+            <div class="indicator" data-slide="2"></div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights">
+        <div class="container">
+            <h2>Key Highlights</h2>
+            <div class="highlight-cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>22+ Years</h3>
+                    <p>Experience in teaching and leadership</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>First Mayor</h3>
+                    <p>Founding Mayor of Busunju (Two terms)</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Party Loyalist</h3>
+                    <p>Put party unity above personal ambition</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Community Defender</h3>
+                    <p>Protected Mityana South from external interference</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-alt">
+        <div class="container">
+            <h2>About Katende: The Man & The Mentor</h2>
+            <div class="content-grid">
+                <div class="content-text">
+                    <h3>Early Life & Education</h3>
+                    <p>Hon. Katende Kezekia Wasswa holds a Diploma in Law and a Degree in Teaching, specializing in History and Economics. This educational foundation has shaped his analytical thinking and communication skills, essential for effective leadership.</p>
+                    
+                    <h3>Leadership Philosophy</h3>
+                    <p>His leadership is guided by core values of <strong>Honesty, Discipline, Communication, Solidarity, and Love for People</strong>. These principles form the bedrock of his service to the community.</p>
+                    
+                    <h3>Personal Motto</h3>
+                    <p class="motto">"Mbwa teyerabira wabwe"</p>
+                    <p>This proverb reflects his belief in perseverance and dedication to serving the people, regardless of challenges.</p>
+                </div>
+                <div class="content-image">
+                    <img src="mp.jpg" alt="">
+                    <!-- <div class="placeholder-img">Hon. Katende Portrait</div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unity Section -->
+    <section id="unity" class="unity-section">
+        <div class="container">
+            <div class="unity-content">
+                <h2>Unity Over Self: A Leader's Sacrifice</h2>
+                <p class="unity-quote">"True leadership means putting the movement's success above personal ambition"</p>
+                <p>In a powerful demonstration of commitment to the party and its people, Hon. Katende made the deliberate and dignified choice to step aside and rally behind the candidate who received the party card, Nalwoga Kevin Nsamba.</p>
+                <p>While many in politics chase positions for personal gain, Hon. Katende stands apart. He finds peace and purpose in serving the community, not in holding titles. His support for the party's chosen candidate showcases a leader who sees the bigger picture—a unified party that can better serve Mityana South.</p>
+                <p>This decision was not one of defeat, but a strategic move to ensure party cohesion, prevent division, and secure victory for the broader movement.</p>
+                <a href="#journey" class="btn btn-outline">Learn More About His Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Political Journey Section -->
+    <section id="journey">
+        <div class="container">
+            <h2>Legacy of Service & Strategic Leadership</h2>
+            
+            <div class="content-grid">
+                <div class="content-text">
+                    <h3>Founding Mayor of Busunju (Two Terms)</h3>
+                    <p>As the first Mayor of Busunju, Hon. Katende achieved remarkable success, including the highest voting rate compared to competitors. His tenure was marked by significant community development projects and effective governance.</p>
+                    
+                    <h3>Defender of Mityana South's Autonomy</h3>
+                    <p>Hon. Katende strongly opposed Buteebi's project of bringing unknown leaders from Mityana North to contest for parliamentary positions in Mityana South. He stood firm in his belief that Mityana South should be represented by leaders who understand the constituency's unique needs and challenges.</p>
+                    
+                    <h3>NUP Contributions</h3>
+                    <p>As an active mobilizer and political mentor within the NUP, Hon. Katende has been a symbol of party discipline and loyalty, consistently working to strengthen the party from the grassroots level.</p>
+                </div>
+                <div class="content-image">
+                    <img src="mps.jpg" alt="">
+                 <!-- <div class="placeholder-img">Political Rally Image</div> -->
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 3rem;">Timeline of Service</h3>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2003 - 2023</h4>
+                        <p>St Francis S.S Busunju <br>
+                            Teacher History and Economics
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>2003 - 2006</h4>
+                        <p>Busunju Collage School <br>
+                            Head Teacher 
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2007 - 2018</h4>
+                        <p>St Francis Higher Kanyogoga <br>
+                            Head Teacher
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>2009- 2015</h4>
+                        <p>Ssekanyonyi Senior Secondary School <br>
+                            Teacher on payroll
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2005 - 2011</h4>
+                        <p>Uganda National Examination Board <br>
+                            UNEB Examiner For Commerce 800/1
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>2011 - 2015</h4>
+                        <p>Uganda National Examination Board <br>
+                            UNEB Examiner For European History 210/3
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2009</h4>
+                        <p> Uganda National Examination Board <br>
+                            UNEB Scout For P.L.E
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>2011</h4>
+                        <p> Uganda National Examination Board <br>
+                            UNEB Scout For O Level
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2011 -2015</h4>
+                        <p>Buganda Kingdom <br>
+                            Appointed by His Majesty the Kabaka of Buganda to represent Singo County in the great Lukiiko.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>2016</h4>
+                        <p> Busunju Town Council Board <br>
+                            Councilor L.C.II Ssekanyonyi S/C
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2016</h4>
+                        <p>Ssekanyonyi Sub-County <br> 
+                            Vice Chairperson L.C.III
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>1<sup>ST</sup> July, 2026 To 2018</h4>
+                        <p>Busunju Town Council <br>
+                        Interim Mayor
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>2018 - 2021</h4>
+                        <p>Busunju Town Council <br>
+                            Mayor
+                        </p>
+                    </div>
+                </div>
+                 <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>2021 - Date</h4>
+                        <p>Busunju Town Council <br>
+                            Mayor
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentorship Section -->
+    <section id="mentorship" class="section-alt">
+        <div class="container">
+            <h2>The Teacher's Foundation: 22 Years of Mentorship</h2>
+            <div class="content-grid">
+                <div class="content-text">
+                    <p>Hon. Katende's teaching career forms the bedrock of his political insight and community leadership. With expertise in History and Economics, he brings deep understanding of societal trends and economic empowerment strategies.</p>
+                    
+                    <h3>Legacy of Mentorship</h3>
+                    <p>Throughout his career, he has mentored numerous politicians, community leaders, and students who have gone on to make significant contributions to society.</p>
+                    
+                    <h3>Teaching Philosophy</h3>
+                    <p>"Education is not just about imparting knowledge, but about shaping character and building future leaders who will transform our communities."</p>
+                </div>
+                <div class="content-image">
+                      <img src="sa.jpg" alt="">
+                <!-- <div class="placeholder-img">Teaching/Mentorship Image</div>-->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prime Pub Section -->
+    <section id="prime-pub">
+        <div class="container">
+            <h2>Prime Pub: Community & Economic Hub</h2>
+            <div class="content-grid">
+                <div class="content-text">
+                    <p>As Founder and CEO of Prime Pub, Hon. Katende has created more than just a business - he has established a vibrant community hub that fosters youth engagement and economic empowerment.</p>
+                    
+                    <h3>Community Impact</h3>
+                    <ul>
+                        <li>Youth Empowerment & Employment opportunities</li>
+                        <li>Hosting community events and concerts</li>
+                        <li>Platform for social and political discourse</li>
+                        <li>Monthly concerts and youth engagements</li>
+                    </ul>
+                    
+                    <p>Prime Pub serves as a testament to Hon. Katende's commitment to creating sustainable economic opportunities while fostering community cohesion.</p>
+                </div>
+                <div class="content-image">
+                  <img src="prime.webp" alt="">
+                   <!-- <div class="placeholder-img">Prime Pub Establishment</div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section-alt">
+        <div class="container">
+            <h2>Leadership Values</h2>
+            <div class="values-list">
+                <div class="value-item">
+                    <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Honesty</h3>
+                    <p>Transparency and integrity in all dealings</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fas fa-user-shield"></i></div>
+                    <h3>Discipline</h3>
+                    <p>Consistent commitment to principles</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Communication</h3>
+                    <p>Open dialogue with constituents</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fas fa-people-carry"></i></div>
+                    <h3>Solidarity</h3>
+                    <p>Unity with the people and party</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Love for People</h3>
+                    <p>Genuine care for community welfare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section 
+    <section>
+        <div class="container">
+            <h2>Media Gallery</h2>
+            <div class="gallery">
+                <div class="gallery-item"><img src="group.jpg" alt=""></div>
+                <div class="gallery-item"><img src="background1.jpg" alt=""></div>
+                <div class="gallery-item"><img src="background4.jpg" alt=""></div>
+                <div class="gallery-item"><img src="background2.jpg" alt=""></div>
+                <div class="gallery-item"><img src="background3.jpg" alt=""></div>
+                <div class="gallery-item"><img src="sav.jpg" alt=""></div>
+            </div>
+        </div>
+    </section>
+-->
+    <!-- Contact Section -->
+    <section id="contact" class="section-alt">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="content-grid">
+                <div class="content-text">
+                    <h3>Connect with Hon. Katende</h3>
+                    <p>For invitations, partnerships, media inquiries, or to share your support, please reach out through the following channels:</p>
+                    
+                    <div style="margin-top: 2rem;">
+                        <h4>Contact Information</h4>
+                        <p><strong>Office Location:</strong> Busunju</p>
+                        <p><strong>Email:</strong> info@katendekw.org</p>
+                    </div>
+                    
+                    <div style="margin-top: 2rem;">
+                        <h4>Follow the Movement</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Hon. Katende Kezekia Wasswa</h3>
+                    <p>Leadership with Dignity. Service with Purpose.</p>
+                    <p>"Mbwa teyerabira wabwe"</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#journey">Political Journey</a></li>
+                        <li><a href="#unity">Party Unity</a></li>
+                        <li><a href="#mentorship">Mentorship</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Hon. Katende Kezekia Wasswa. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.mobile-menu').classList.toggle('active');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('.mobile-menu').classList.remove('active');
+                }
+            });
+        });
+
+        // Hero Carousel
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.hero-slide');
+        const indicators = document.querySelectorAll('.indicator');
+        const slideCount = slides.length;
+        
+        function showSlide(index) {
+            // Hide all slides
+            slides.forEach(slide => {
+                slide.classList.remove('active');
+            });
+            
+            // Remove active class from all indicators
+            indicators.forEach(indicator => {
+                indicator.classList.remove('active');
+            });
+            
+            // Show the selected slide
+            slides[index].classList.add('active');
+            indicators[index].classList.add('active');
+            
+            currentSlide = index;
+        }
+        
+        // Auto-advance slides
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slideCount;
+            showSlide(currentSlide);
+        }
+        
+        // Set up auto-advance
+        setInterval(nextSlide, 5000);
+        
+        // Set up indicator clicks
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                showSlide(index);
+            });
+        });
+    </script>
+</body>
+</html>
